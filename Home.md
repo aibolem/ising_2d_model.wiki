@@ -25,3 +25,17 @@ field strength 10
 
 ![image](https://github.com/user-attachments/assets/0e80708e-cc45-44a1-b544-32cb2961eda2)
 
+# where to use💲? [used]
+
+https://www.arte.tv/fr/videos/111032-002-A/plages-d-europe/
+
+ab 09.17 
+
+![image](https://github.com/user-attachments/assets/a1da0615-9b39-4ac1-8e72-9c3b2902a21e)
+
+
+https://www.takterrassen.se/
+
+![image](https://github.com/user-attachments/assets/556eeb47-61a1-4472-b677-c582731d352a)
+
+ლი ბ.
