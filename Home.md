@@ -38,4 +38,14 @@ https://www.takterrassen.se/
 
 ![image](https://github.com/user-attachments/assets/556eeb47-61a1-4472-b677-c582731d352a)
 
+on obelisk:
+
+Рунический календарь с эстонского острова [Сааремаа,](https://en.wikipedia.org/wiki/Saaremaa) где каждый месяц изображен на отдельной деревянной доске.
+
+![Ancient_runic_calendar_from_Sāmsala](https://github.com/user-attachments/assets/bd90735a-c67d-4514-9c2b-d5784a3b7b92)
+
+![Sami_Runic_Calendar_studied_by_Eirikr_Magnusson_published_1877](https://github.com/user-attachments/assets/ab96e16c-88ad-4bfa-86ff-cea12f2d9c43)
+
+https://en.wikipedia.org/wiki/Runic_calendar
+
 ლი ბ.
