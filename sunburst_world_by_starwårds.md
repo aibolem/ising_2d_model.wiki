@@ -28,4 +28,4 @@ World
 ![image](https://github.com/barionleg/sunburst-chart/assets/102619282/c7e12396-8722-4808-85d2-4fcc627d2561)
 
 
-sunburst_world_by_starwårds
+[sunburst_world_by_starwårds](https://github.com/aibolem/ising_2d_model/wiki/sunburst_world_by_starw%C3%A5rds)
