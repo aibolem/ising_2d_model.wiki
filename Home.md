@@ -48,4 +48,61 @@ on obelisk:
 
 https://en.wikipedia.org/wiki/Runic_calendar
 
+
+![image](https://github.com/user-attachments/assets/de960c3f-5fa0-4dee-92e9-9ee58b5aecd6)
+
+https://en.wikipedia.org/wiki/Barycentric_coordinate_system
+
+![image](https://github.com/user-attachments/assets/3e6a4e28-86f4-4331-93ac-18910bff5e87)
+
+L'isobarycentre G des 3 points non alignés (A,B,C) a pour coordonnées barycentriques dans ce repère du plan (1,1,1) ou, en coordonnées normalisées, (1/3, 1/3, 1/3).
+
+![image](https://github.com/user-attachments/assets/02a56e04-6d55-4b5e-bc62-ad6384005307)
+
+Interprétation des coordonnées barycentriques en termes de rapports d'aires.
+
+https://en.wikipedia.org/wiki/Barycenter_(physics) går till https://sv.wikipedia.org/wiki/Masscentrum
+
+![image](https://github.com/user-attachments/assets/92d26b73-c5e3-44fa-a00a-4bc82f2f00c9)
+
+
+https://en.wikipedia.org/wiki/Barycenter_(astronomy)
+
+![image](https://github.com/user-attachments/assets/bcab4923-d5d9-42e2-b176-f342eda86762)
+
+<html>
+<body>
+<!--StartFragment-->
+Part of a series on
+--
+
+ 
+
+
+<!--EndFragment-->
+</body>
+</html>
+
+
+Part of a series on
+Astrodynamics
+
+[Orbital mechanics](https://en.wikipedia.org/wiki/Orbital_mechanics)
+
+# moving in gen or Solar_system_barycenter
+
+Изменение положения барицентра [Солнечной системы](https://ru.wikipedia.org/wiki/%D0%A1%D0%BE%D0%BB%D0%BD%D0%B5%D1%87%D0%BD%D0%B0%D1%8F_%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0) относительно Солнца во времени
+
+![image](https://github.com/user-attachments/assets/028790af-d4bc-4fb3-bf2f-dc31a0a7f10d)
+https://ru.wikipedia.org/wiki/Барицентр_(астрономия)
+
+https://sv.wikipedia.org/wiki/Tetraeder
+
+![image](https://github.com/user-attachments/assets/163eedbe-f4f1-406f-bba2-d279fc0ef0e8)
+
+Правильный тетраэдр. Tp — [центр тяжести](https://sv.wikipedia.org/wiki/Tyngdpunkt) тетраэдра .
+
+![image](https://github.com/user-attachments/assets/4d751fb3-1396-4b73-82bb-95a21584b8c7)
+
+
 ლი ბ.
