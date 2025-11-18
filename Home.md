@@ -1,5 +1,8 @@
 [Welcome to the ising_2d_model wiki!](https://github.com/aibolem/ising_2d_model/wiki)
 
+<img width="57" height="57" alt="image" src="https://github.com/user-attachments/assets/ce812ea9-9941-40ee-929d-40fdf2d54d57" />
+
+
 [От фхвАД](https://github.com/barionleg/froide/wiki) т.н. [fröide](https://barionleg.github.io/froide/)
 
 а я даже ещё не разъяснял чтО есть ф в физикА hимиЯ (ХимиЯ груво гОвÅРДЯ) энаД  ძиалект Русский
