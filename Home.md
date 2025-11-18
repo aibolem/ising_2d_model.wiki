@@ -2,6 +2,14 @@
 
 lokalt:  file:///L:/Umstwenni_R%E2%82%BD/Harmonic_oscillator_baryons_Faiman_1968.pdf
 
+<img width="276" height="290" alt="image" src="https://github.com/user-attachments/assets/89edd280-130e-4f74-99ba-59c7e7e31963" />
+
+Audio uR: "L:\Umstwenni_R₽\uR_hobf1968.wav"
+
+Audio Eи: "L:\Umstwenni_R₽\hobf1968_ka.wav"
+
+
+
 <img width="57" height="57" alt="image" src="https://github.com/user-attachments/assets/ce812ea9-9941-40ee-929d-40fdf2d54d57" />
 
 
