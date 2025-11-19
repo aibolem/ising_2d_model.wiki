@@ -1,4 +1,4 @@
-ThermoAcoustiC
+[ThermoAcoustiC](https://github.com/aibolem/ising_2d_model/wiki/ThermoAcoustiC)
 
 Understanding Thermoacoustic Engines & Refrigerators (CZE Subtitles)
 
