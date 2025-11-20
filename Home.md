@@ -1,5 +1,7 @@
 [Welcome to the ising_2d_model wiki!](https://github.com/aibolem/ising_2d_model/wiki)
 
+ммммммммммммммммммммммммммммммммммммммммммммммммммммммммммммммммммммммммммммммммммммммммммммм
+
 lokalt:  file:///L:/Umstwenni_R%E2%82%BD/Harmonic_oscillator_baryons_Faiman_1968.pdf
 
 <img width="276" height="290" alt="image" src="https://github.com/user-attachments/assets/89edd280-130e-4f74-99ba-59c7e7e31963" />
