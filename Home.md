@@ -71,6 +71,10 @@ on obelisk:
 
 Рунический календарь с эстонского острова [Сааремаа,](https://en.wikipedia.org/wiki/Saaremaa) где каждый месяц изображен на отдельной деревянной доске.
 
+<img width="2128" height="3176" alt="image" src="https://github.com/user-attachments/assets/07735996-f2f3-4ccd-b879-921ad09241f5" />
+
+from begining I find it turned to strange way, but when we remembær [temphiicsa.p.js](https://github.com/barionleg/temphIicsad3ep.js/wiki) all goes as it have to be ... 
+
 ![Ancient_runic_calendar_from_Sāmsala](https://github.com/user-attachments/assets/bd90735a-c67d-4514-9c2b-d5784a3b7b92)
 
 ![Sami_Runic_Calendar_studied_by_Eirikr_Magnusson_published_1877](https://github.com/user-attachments/assets/ab96e16c-88ad-4bfa-86ff-cea12f2d9c43)
